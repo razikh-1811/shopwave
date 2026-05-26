@@ -1,0 +1,13 @@
+{
+  "name": "shopwave-ecommerce",
+  "version": "1.0.0",
+  "description": "Full-stack E-Commerce application with React + Node.js + MongoDB",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "seed": "cd backend && node seed.js",
+    "start:backend": "cd backend && npm start"
+  },
+  "keywords": ["ecommerce", "react", "nodejs", "mongodb", "fullstack"]
+}
